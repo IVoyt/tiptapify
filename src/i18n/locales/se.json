@@ -267,6 +267,19 @@
       "width": "Bredd"
     }
   },
+  "findReplace": {
+    "find": "Sök",
+    "replaceWith": "Ersätt med",
+    "previous": "Föregående träff (Shift+Enter)",
+    "next": "Nästa träff (Enter)",
+    "caseSensitive": "Matcha versaler",
+    "wholeWord": "Endast hela ord",
+    "regex": "Reguljärt uttryck",
+    "replace": "Ersätt",
+    "replaceAll": "Ersätt alla",
+    "close": "Stäng (Esc)",
+    "noResults": "Inga träffar"
+  },
   "footer": {
     "chars": "tecken",
     "limit": "teckengräns",

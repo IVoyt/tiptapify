@@ -267,6 +267,19 @@
       "width": "Bredd"
     }
   },
+  "findReplace": {
+    "find": "Finn",
+    "replaceWith": "Erstatt med",
+    "previous": "Forrige treff (Shift+Enter)",
+    "next": "Neste treff (Enter)",
+    "caseSensitive": "Skill mellom store og små bokstaver",
+    "wholeWord": "Bare hele ord",
+    "regex": "Regulært uttrykk",
+    "replace": "Erstatt",
+    "replaceAll": "Erstatt alle",
+    "close": "Lukk (Esc)",
+    "noResults": "Ingen treff"
+  },
   "footer": {
     "chars": "tegn",
     "limit": "tegnlimit",

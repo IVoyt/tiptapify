@@ -267,6 +267,19 @@
       "width": "Lățime"
     }
   },
+  "findReplace": {
+    "find": "Caută",
+    "replaceWith": "Înlocuiește cu",
+    "previous": "Potrivirea anterioară (Shift+Enter)",
+    "next": "Potrivirea următoare (Enter)",
+    "caseSensitive": "Potrivește majusculele",
+    "wholeWord": "Doar cuvinte întregi",
+    "regex": "Expresie regulată",
+    "replace": "Înlocuiește",
+    "replaceAll": "Înlocuiește tot",
+    "close": "Închide (Esc)",
+    "noResults": "Nicio potrivire"
+  },
   "footer": {
     "chars": "caractere",
     "limit": "limită de caractere",

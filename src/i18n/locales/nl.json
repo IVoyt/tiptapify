@@ -267,6 +267,19 @@
       "width": "Breedte"
     }
   },
+  "findReplace": {
+    "find": "Zoeken",
+    "replaceWith": "Vervangen door",
+    "previous": "Vorige overeenkomst (Shift+Enter)",
+    "next": "Volgende overeenkomst (Enter)",
+    "caseSensitive": "Hoofdlettergevoelig",
+    "wholeWord": "Alleen hele woorden",
+    "regex": "Reguliere expressie",
+    "replace": "Vervangen",
+    "replaceAll": "Alles vervangen",
+    "close": "Sluiten (Esc)",
+    "noResults": "Geen overeenkomsten"
+  },
   "footer": {
     "chars": "tekens",
     "limit": "tekens limiet",

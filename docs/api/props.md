@@ -631,6 +631,17 @@ How the saved HTML carries the look of link cards, images with captions, videos,
 <Tiptapify v-model="html" content-styles="classes" />
 ```
 
+### `findReplace`
+
+- **Type:** `boolean`
+- **Default:** `true`
+
+Find and replace in the text: <kbd>Ctrl</kbd>/<kbd>Cmd</kbd>+<kbd>F</kbd> opens a panel over the editor under the mouse, or over the focused one (elsewhere on the page the browser's own search stays). It looks for the selected words, matches case, whole words or a regular expression, moves between the matches with <kbd>Enter</kbd> / <kbd>Shift</kbd>+<kbd>Enter</kbd>, replaces one or all, and closes with <kbd>Esc</kbd>; a read-only editor only finds. `false` leaves <kbd>Ctrl</kbd>/<kbd>Cmd</kbd>+<kbd>F</kbd> to the browser.
+
+```vue
+<Tiptapify v-model="html" :find-replace="false" />
+```
+
 ### `linkPreview`
 
 - **Type:** `{ endpoint: string, headers?: Record<string, string> }` ([`TiptapifyLinkPreviewOptions`](/api/types#tiptapifylinkpreviewoptions))

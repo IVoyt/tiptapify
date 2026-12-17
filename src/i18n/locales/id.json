@@ -267,6 +267,19 @@
       "width": "Lebar"
     }
   },
+  "findReplace": {
+    "find": "Cari",
+    "replaceWith": "Ganti dengan",
+    "previous": "Hasil sebelumnya (Shift+Enter)",
+    "next": "Hasil berikutnya (Enter)",
+    "caseSensitive": "Cocokkan huruf besar/kecil",
+    "wholeWord": "Hanya kata utuh",
+    "regex": "Ekspresi reguler",
+    "replace": "Ganti",
+    "replaceAll": "Ganti semua",
+    "close": "Tutup (Esc)",
+    "noResults": "Tidak ada hasil"
+  },
   "footer": {
     "chars": "karakter",
     "limit": "batas karakter",

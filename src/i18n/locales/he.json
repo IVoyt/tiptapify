@@ -267,6 +267,19 @@
       "width": "רוחב"
     }
   },
+  "findReplace": {
+    "find": "חיפוש",
+    "replaceWith": "החלפה ב",
+    "previous": "ההתאמה הקודמת (Shift+Enter)",
+    "next": "ההתאמה הבאה (Enter)",
+    "caseSensitive": "התאמת אותיות רישיות",
+    "wholeWord": "מילים שלמות בלבד",
+    "regex": "ביטוי רגולרי",
+    "replace": "החלפה",
+    "replaceAll": "החלפת הכול",
+    "close": "סגירה (Esc)",
+    "noResults": "אין התאמות"
+  },
   "footer": {
     "chars": "תווים",
     "limit": "מגבלת תווים",

@@ -267,6 +267,19 @@
       "width": "Широчина"
     }
   },
+  "findReplace": {
+    "find": "Търсене",
+    "replaceWith": "Замяна с",
+    "previous": "Предишно съвпадение (Shift+Enter)",
+    "next": "Следващо съвпадение (Enter)",
+    "caseSensitive": "Различавай главни и малки букви",
+    "wholeWord": "Само цели думи",
+    "regex": "Регулярен израз",
+    "replace": "Замяна",
+    "replaceAll": "Замяна на всички",
+    "close": "Затвори (Esc)",
+    "noResults": "Няма съвпадения"
+  },
   "footer": {
     "chars": "символа",
     "limit": "лимит на символи",

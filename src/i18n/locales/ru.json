@@ -267,6 +267,19 @@
       "width": "Ширина"
     }
   },
+  "findReplace": {
+    "find": "Найти",
+    "replaceWith": "Заменить на",
+    "previous": "Предыдущее совпадение (Shift+Enter)",
+    "next": "Следующее совпадение (Enter)",
+    "caseSensitive": "Учитывать регистр",
+    "wholeWord": "Только целые слова",
+    "regex": "Регулярное выражение",
+    "replace": "Заменить",
+    "replaceAll": "Заменить всё",
+    "close": "Закрыть (Esc)",
+    "noResults": "Нет совпадений"
+  },
   "footer": {
     "chars": "символы",
     "limit": "лимит символов",

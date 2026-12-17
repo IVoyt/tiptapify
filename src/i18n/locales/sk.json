@@ -267,6 +267,19 @@
       "width": "Šírka"
     }
   },
+  "findReplace": {
+    "find": "Nájsť",
+    "replaceWith": "Nahradiť za",
+    "previous": "Predchádzajúci výskyt (Shift+Enter)",
+    "next": "Ďalší výskyt (Enter)",
+    "caseSensitive": "Rozlišovať veľkosť písmen",
+    "wholeWord": "Iba celé slová",
+    "regex": "Regulárny výraz",
+    "replace": "Nahradiť",
+    "replaceAll": "Nahradiť všetko",
+    "close": "Zavrieť (Esc)",
+    "noResults": "Žiadne výsledky"
+  },
   "footer": {
     "chars": "znakov",
     "limit": "limit znakov",

@@ -267,6 +267,19 @@
       "width": "Širina"
     }
   },
+  "findReplace": {
+    "find": "Пронађи",
+    "replaceWith": "Замени са",
+    "previous": "Претходни погодак (Shift+Enter)",
+    "next": "Следећи погодак (Enter)",
+    "caseSensitive": "Разликуј велика и мала слова",
+    "wholeWord": "Само целе речи",
+    "regex": "Регуларни израз",
+    "replace": "Замени",
+    "replaceAll": "Замени све",
+    "close": "Затвори (Esc)",
+    "noResults": "Нема погодака"
+  },
   "footer": {
     "chars": "znakova",
     "limit": "limit znakova",

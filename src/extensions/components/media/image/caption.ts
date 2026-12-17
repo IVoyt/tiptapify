@@ -265,7 +265,7 @@ export const ImageWithCaption = Image.extend<ImageWithCaptionOptions>({
       }
       nodeView.stopEvent = (event: Event) => caption.contains(event.target as Node)
       nodeView.ignoreMutation = (mutation: MutationRecord) => caption.contains(mutation.target)
-        || (mutation.type === 'attributes' && mutation.target === nodeView.dom)
+        || (mutation.type === 'attributes' && nodeView.dom.contains(mutation.target))
 
       return nodeView
     }

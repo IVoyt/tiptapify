@@ -267,6 +267,19 @@
       "width": "Plotis"
     }
   },
+  "findReplace": {
+    "find": "Rasti",
+    "replaceWith": "Pakeisti į",
+    "previous": "Ankstesnis atitikmuo (Shift+Enter)",
+    "next": "Kitas atitikmuo (Enter)",
+    "caseSensitive": "Skirti didžiąsias raides",
+    "wholeWord": "Tik visi žodžiai",
+    "regex": "Reguliarusis reiškinys",
+    "replace": "Pakeisti",
+    "replaceAll": "Pakeisti visus",
+    "close": "Uždaryti (Esc)",
+    "noResults": "Atitikmenų nėra"
+  },
   "footer": {
     "chars": "simboliai",
     "limit": "simbolių limitas",

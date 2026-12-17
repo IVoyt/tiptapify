@@ -267,6 +267,19 @@
       "width": "Largeur"
     }
   },
+  "findReplace": {
+    "find": "Rechercher",
+    "replaceWith": "Remplacer par",
+    "previous": "Résultat précédent (Shift+Enter)",
+    "next": "Résultat suivant (Enter)",
+    "caseSensitive": "Respecter la casse",
+    "wholeWord": "Mots entiers uniquement",
+    "regex": "Expression régulière",
+    "replace": "Remplacer",
+    "replaceAll": "Tout remplacer",
+    "close": "Fermer (Esc)",
+    "noResults": "Aucun résultat"
+  },
   "footer": {
     "chars": "caractères",
     "limit": "limite de caractères",

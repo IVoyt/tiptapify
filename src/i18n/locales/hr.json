@@ -267,6 +267,19 @@
       "width": "Širina"
     }
   },
+  "findReplace": {
+    "find": "Pronađi",
+    "replaceWith": "Zamijeni s",
+    "previous": "Prethodni pogodak (Shift+Enter)",
+    "next": "Sljedeći pogodak (Enter)",
+    "caseSensitive": "Razlikuj velika i mala slova",
+    "wholeWord": "Samo cijele riječi",
+    "regex": "Regularni izraz",
+    "replace": "Zamijeni",
+    "replaceAll": "Zamijeni sve",
+    "close": "Zatvori (Esc)",
+    "noResults": "Nema pogodaka"
+  },
   "footer": {
     "chars": "znakova",
     "limit": "limit znakova",
