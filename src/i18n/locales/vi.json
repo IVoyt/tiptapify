@@ -267,6 +267,19 @@
       "width": "Chiều rộng"
     }
   },
+  "findReplace": {
+    "find": "Tìm",
+    "replaceWith": "Thay bằng",
+    "previous": "Kết quả trước (Shift+Enter)",
+    "next": "Kết quả tiếp theo (Enter)",
+    "caseSensitive": "Phân biệt hoa thường",
+    "wholeWord": "Chỉ nguyên từ",
+    "regex": "Biểu thức chính quy",
+    "replace": "Thay thế",
+    "replaceAll": "Thay thế tất cả",
+    "close": "Đóng (Esc)",
+    "noResults": "Không có kết quả"
+  },
   "footer": {
     "chars": "ký tự",
     "limit": "giới hạn ký tự",

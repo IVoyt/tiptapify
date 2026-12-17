@@ -21,6 +21,7 @@ import MenuBubble from '@tiptapify/components/MenuBubble.vue'
 import MenuFloating from '@tiptapify/components/MenuFloating.vue'
 import ImageBubbleMenu from '@tiptapify/components/ImageBubbleMenu.vue'
 import PasteCardMenu from '@tiptapify/extensions/components/media/linkCard/PasteCardMenu.vue'
+import FindReplacePanel from '@tiptapify/components/FindReplacePanel.vue'
 
 import { useI18n } from 'vue-i18n'
 
@@ -77,6 +78,8 @@ const props = defineProps({
   // How the saved HTML carries the look of its content: `inline` styles, or `classes` for a site that loads
   // tiptapify/content.css
   contentStyles: { type: String as PropType<TiptapifyContentStyles>, default: 'inline' },
+  // Find and replace in the text: Ctrl/Cmd+F over the editor or in it opens the panel
+  findReplace: { type: Boolean, default() { return true } },
 })
 
 const emit = defineEmits(['update:modelValue', 'editor-ready', 'content-changed'])
@@ -184,6 +187,7 @@ if (typeof document !== 'undefined' && !document.getElementById(CONTENT_STYLE_ID
 }
 
 const scrollContainer = ref<HTMLElement | null>(null)
+const frame = ref<HTMLElement | null>(null)
 provide('tiptapifyScrollContainer', scrollContainer)
 provide('tiptapifyI18n', { t })
 provide('tiptapifyAi', tiptapifyAi)
@@ -227,7 +231,7 @@ onBeforeUnmount(() => {
     :class="rootClasses"
     :style="resolvedSkin.tokens"
   >
-    <div :class="`tiptapify-frame rounded-${rounded}`">
+    <div ref="frame" :class="`tiptapify-frame rounded-${rounded}`">
       <template v-if="toolbar">
         <Toolbar
           v-if="editor"
@@ -240,6 +244,8 @@ onBeforeUnmount(() => {
           :theme="currentTheme"
         />
       </template>
+
+      <FindReplacePanel v-if="findReplace && editor" :frame="frame" />
 
       <VProgressLinear v-model="loadingProgress" :color="loadingColor" :height="loadingHeight" :indeterminate="loading" />
 
@@ -310,6 +316,8 @@ onBeforeUnmount(() => {
  * shading rule, not a catalog token).
  */
 .tiptapify-frame {
+  /* The find and replace panel floats over the top of the text */
+  position: relative;
   border: var(--tf-frame-border, 1px solid rgba(var(--v-border-color), var(--v-border-opacity)));
   border-top: 0;
   background: var(--tf-frame-bg, transparent);
@@ -913,5 +921,16 @@ onBeforeUnmount(() => {
     align-items: center;
     gap: 8px;
   }
+}
+
+/* Find and replace results: every match, and the one the panel stands on */
+.tiptap .find-and-replace-result {
+  border-radius: 2px;
+  background-color: rgba(var(--v-theme-warning), 0.3);
+}
+
+.tiptap .find-and-replace-result-current {
+  background-color: rgba(var(--v-theme-warning), 0.75);
+  outline: 1px solid rgb(var(--v-theme-warning));
 }
 </style>

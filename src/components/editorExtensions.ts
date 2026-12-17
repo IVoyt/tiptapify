@@ -25,6 +25,7 @@ import { Underline } from '@tiptap/extension-underline'
 import { TableKit } from '@tiptap/extension-table'
 import { CodeBlockLowlight } from '@tiptap/extension-code-block-lowlight'
 import { InvisibleCharacters } from '@tiptap/extension-invisible-characters'
+import { FindAndReplace } from '@tiptap/extension-find-and-replace'
 
 import { default as Iframe } from '@tiptapify/extensions/components/media/iframe'
 import { ResetChanges } from '@tiptapify/extensions/components/actions/reset/resetChanges'
@@ -166,6 +167,8 @@ export function editorExtensions (
     InvisibleCharacters.configure({
       visible: false,
     }),
+    // Driven by the find and replace panel (Ctrl/Cmd+F); the highlight follows the theme (Tiptapify.vue)
+    FindAndReplace.configure({ injectCSS: false }),
     BulletListCircle,
     BulletListSquare,
     ListStyle,

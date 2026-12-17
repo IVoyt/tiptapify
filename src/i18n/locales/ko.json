@@ -267,6 +267,19 @@
       "width": "너비"
     }
   },
+  "findReplace": {
+    "find": "찾기",
+    "replaceWith": "바꿀 내용",
+    "previous": "이전 결과 (Shift+Enter)",
+    "next": "다음 결과 (Enter)",
+    "caseSensitive": "대/소문자 구분",
+    "wholeWord": "전체 단어만",
+    "regex": "정규식",
+    "replace": "바꾸기",
+    "replaceAll": "모두 바꾸기",
+    "close": "닫기 (Esc)",
+    "noResults": "일치 항목 없음"
+  },
   "footer": {
     "chars": "글자",
     "limit": "글자 제한",

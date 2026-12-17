@@ -267,6 +267,19 @@
       "width": "幅"
     }
   },
+  "findReplace": {
+    "find": "検索",
+    "replaceWith": "置換後の文字列",
+    "previous": "前の一致 (Shift+Enter)",
+    "next": "次の一致 (Enter)",
+    "caseSensitive": "大文字と小文字を区別",
+    "wholeWord": "単語単位",
+    "regex": "正規表現",
+    "replace": "置換",
+    "replaceAll": "すべて置換",
+    "close": "閉じる (Esc)",
+    "noResults": "一致なし"
+  },
   "footer": {
     "chars": "文字数",
     "limit": "文字制限",

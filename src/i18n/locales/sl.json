@@ -267,6 +267,19 @@
       "width": "Širina"
     }
   },
+  "findReplace": {
+    "find": "Najdi",
+    "replaceWith": "Zamenjaj z",
+    "previous": "Prejšnji zadetek (Shift+Enter)",
+    "next": "Naslednji zadetek (Enter)",
+    "caseSensitive": "Razlikuj velike in male črke",
+    "wholeWord": "Samo cele besede",
+    "regex": "Regularni izraz",
+    "replace": "Zamenjaj",
+    "replaceAll": "Zamenjaj vse",
+    "close": "Zapri (Esc)",
+    "noResults": "Ni zadetkov"
+  },
   "footer": {
     "chars": "znakov",
     "limit": "omejitev znakov",

@@ -267,6 +267,19 @@
       "width": "ความกว้าง"
     }
   },
+  "findReplace": {
+    "find": "ค้นหา",
+    "replaceWith": "แทนที่ด้วย",
+    "previous": "รายการก่อนหน้า (Shift+Enter)",
+    "next": "รายการถัดไป (Enter)",
+    "caseSensitive": "ตรงตามตัวพิมพ์",
+    "wholeWord": "ทั้งคำเท่านั้น",
+    "regex": "นิพจน์ปกติ",
+    "replace": "แทนที่",
+    "replaceAll": "แทนที่ทั้งหมด",
+    "close": "ปิด (Esc)",
+    "noResults": "ไม่พบรายการ"
+  },
   "footer": {
     "chars": "ตัวอักษร",
     "limit": "ขีดจำกัดตัวอักษร",

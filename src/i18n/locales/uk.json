@@ -267,6 +267,19 @@
       "width": "Ширина"
     }
   },
+  "findReplace": {
+    "find": "Знайти",
+    "replaceWith": "Замінити на",
+    "previous": "Попередній збіг (Shift+Enter)",
+    "next": "Наступний збіг (Enter)",
+    "caseSensitive": "Враховувати регістр",
+    "wholeWord": "Лише цілі слова",
+    "regex": "Регулярний вираз",
+    "replace": "Замінити",
+    "replaceAll": "Замінити все",
+    "close": "Закрити (Esc)",
+    "noResults": "Немає збігів"
+  },
   "footer": {
     "chars": "символи",
     "limit": "ліміт символів",

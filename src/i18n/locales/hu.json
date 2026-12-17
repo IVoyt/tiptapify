@@ -267,6 +267,19 @@
       "width": "Szélesség"
     }
   },
+  "findReplace": {
+    "find": "Keresés",
+    "replaceWith": "Csere erre",
+    "previous": "Előző találat (Shift+Enter)",
+    "next": "Következő találat (Enter)",
+    "caseSensitive": "Kis- és nagybetűk",
+    "wholeWord": "Csak egész szavak",
+    "regex": "Reguláris kifejezés",
+    "replace": "Csere",
+    "replaceAll": "Összes cseréje",
+    "close": "Bezárás (Esc)",
+    "noResults": "Nincs találat"
+  },
   "footer": {
     "chars": "karakterek",
     "limit": "karakterkorlát",

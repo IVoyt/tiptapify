@@ -1,3 +1,8 @@
+### 0.4.4
+- find and replace (`findReplace` prop, on by default): <kbd>Ctrl</kbd>/<kbd>Cmd</kbd>+<kbd>F</kbd> over the editor or in it opens a panel — the selected words to look for, match case, whole words, regular expression, previous / next (<kbd>Shift</kbd>+<kbd>Enter</kbd> / <kbd>Enter</kbd>), replace, replace all, <kbd>Esc</kbd> closes; the matches are highlighted in the theme's warning color; a read-only editor only finds; built on `@tiptap/extension-find-and-replace`
+- Tiptap 3.35: every `@tiptap/*` package goes from 3.31 to 3.35
+- resizing an image by dragging keeps its new size again: the newer ProseMirror redrew the image when the drag changed the style of its `<img>`, which ended the drag
+
 ### 0.4.3
 - the ProseMirror plugin API is exported: `Extension` (declared in `index.d.ts` but missing from the build), `Plugin`, `PluginKey`, `Decoration`, `DecorationSet` — the same copy of `@tiptap/pm` the editor of the build runs on, so a host can draw decorations (shown in the editor, never saved to HTML/JSON) without a copy of its own
 

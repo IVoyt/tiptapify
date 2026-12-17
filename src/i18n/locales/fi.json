@@ -267,6 +267,19 @@
       "width": "Leveys"
     }
   },
+  "findReplace": {
+    "find": "Etsi",
+    "replaceWith": "Korvaa tekstillä",
+    "previous": "Edellinen osuma (Shift+Enter)",
+    "next": "Seuraava osuma (Enter)",
+    "caseSensitive": "Sama kirjainkoko",
+    "wholeWord": "Vain kokonaiset sanat",
+    "regex": "Säännöllinen lauseke",
+    "replace": "Korvaa",
+    "replaceAll": "Korvaa kaikki",
+    "close": "Sulje (Esc)",
+    "noResults": "Ei osumia"
+  },
   "footer": {
     "chars": "merkkiä",
     "limit": "merkkien enimmäismäärä",

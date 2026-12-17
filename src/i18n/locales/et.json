@@ -267,6 +267,19 @@
       "width": "Laius"
     }
   },
+  "findReplace": {
+    "find": "Otsi",
+    "replaceWith": "Asenda tekstiga",
+    "previous": "Eelmine vaste (Shift+Enter)",
+    "next": "Järgmine vaste (Enter)",
+    "caseSensitive": "Tõstutundlik",
+    "wholeWord": "Ainult terved sõnad",
+    "regex": "Regulaaravaldis",
+    "replace": "Asenda",
+    "replaceAll": "Asenda kõik",
+    "close": "Sulge (Esc)",
+    "noResults": "Vasteid pole"
+  },
   "footer": {
     "chars": "märke",
     "limit": "märkide piirang",

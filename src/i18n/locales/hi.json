@@ -267,6 +267,19 @@
       "width": "चौड़ाई"
     }
   },
+  "findReplace": {
+    "find": "खोजें",
+    "replaceWith": "इससे बदलें",
+    "previous": "पिछला मिलान (Shift+Enter)",
+    "next": "अगला मिलान (Enter)",
+    "caseSensitive": "केस मिलाएँ",
+    "wholeWord": "केवल पूरे शब्द",
+    "regex": "रेगुलर एक्सप्रेशन",
+    "replace": "बदलें",
+    "replaceAll": "सभी बदलें",
+    "close": "बंद करें (Esc)",
+    "noResults": "कोई मिलान नहीं"
+  },
   "footer": {
     "chars": "अक्षर",
     "limit": "अक्षर सीमा",

@@ -267,6 +267,19 @@
       "width": "Platums"
     }
   },
+  "findReplace": {
+    "find": "Quaere",
+    "replaceWith": "Substitue cum",
+    "previous": "Inventum prius (Shift+Enter)",
+    "next": "Inventum proximum (Enter)",
+    "caseSensitive": "Litteras maiusculas discerne",
+    "wholeWord": "Verba integra tantum",
+    "regex": "Expressio regularis",
+    "replace": "Substitue",
+    "replaceAll": "Omnia substitue",
+    "close": "Claude (Esc)",
+    "noResults": "Nihil inventum"
+  },
   "footer": {
     "chars": "zīmes",
     "limit": "zīmju ierobežojums",

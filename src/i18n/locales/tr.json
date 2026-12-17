@@ -267,6 +267,19 @@
       "width": "Genişlik"
     }
   },
+  "findReplace": {
+    "find": "Bul",
+    "replaceWith": "Şununla değiştir",
+    "previous": "Önceki eşleşme (Shift+Enter)",
+    "next": "Sonraki eşleşme (Enter)",
+    "caseSensitive": "Büyük/küçük harf duyarlı",
+    "wholeWord": "Yalnızca tam sözcükler",
+    "regex": "Düzenli ifade",
+    "replace": "Değiştir",
+    "replaceAll": "Tümünü değiştir",
+    "close": "Kapat (Esc)",
+    "noResults": "Eşleşme yok"
+  },
   "footer": {
     "chars": "karakter",
     "limit": "karakter sınırı",

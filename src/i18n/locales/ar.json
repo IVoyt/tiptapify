@@ -267,6 +267,19 @@
       "width": "العرض"
     }
   },
+  "findReplace": {
+    "find": "بحث",
+    "replaceWith": "استبدال بـ",
+    "previous": "التطابق السابق (Shift+Enter)",
+    "next": "التطابق التالي (Enter)",
+    "caseSensitive": "مطابقة حالة الأحرف",
+    "wholeWord": "الكلمات الكاملة فقط",
+    "regex": "تعبير نمطي",
+    "replace": "استبدال",
+    "replaceAll": "استبدال الكل",
+    "close": "إغلاق (Esc)",
+    "noResults": "لا توجد نتائج"
+  },
   "footer": {
     "chars": "حروف",
     "limit": "حد الأحرف",
